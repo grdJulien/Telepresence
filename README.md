@@ -8,9 +8,9 @@ ECAM LaSalle Lyon, IT & Robotics Labs (EENG4, 2026). Full report: [docs/report.p
 
 | Member | Role |
 |---|---|
-| Julien Giraud | LiDAR pen tracking and board recognition |
-| Maxim You | Scrum master, cameras, main node |
-| Anna Flechet | Manipulator |
+| Julien | LiDAR pen tracking and board recognition |
+| Maxim | Scrum master, cameras, main node |
+| Anna | Manipulator |
 
 ## Features
 
