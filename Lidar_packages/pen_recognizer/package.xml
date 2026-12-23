@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>pen_recognizer</name>
+  <version>0.1.0</version>
+  <description>Trace et reconnaissance de ce qui est ecrit a partir de /pen_position</description>
+  <maintainer email="julien@example.com">Julien</maintainer>
+  <license>MIT</license>
+
+  <depend>rclpy</depend>
+  <depend>geometry_msgs</depend>
+  <depend>std_msgs</depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
